@@ -16,7 +16,7 @@ SMolPhot is an open-source operating system independent data analysis and visual
 # Getting started
 
 * User Manual and getting started: [[User manual]]
-* Source code: [Source](https://bitbucket.org/ardiloot/smolphot-software/src)
-* Downloads: [Downloads](https://bitbucket.org/ardiloot/smolphot-software/downloads)
+* Source code: [Source](https://github.com/ardiloot/SMolPhot)
+* Downloads: [Downloads](https://github.com/ardiloot/SMolPhot/releases)
 
 ![SMolPhot](images/gui_ER1.LD-2D.png)
