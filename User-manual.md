@@ -45,11 +45,11 @@ The following instructions guide you throught the installation of SMolPhot softw
 
 ## Download and install
 
-- Download and run the [SMolPhot installer](https://bitbucket.org/ardiloot/smolphot-software/downloads/SMolPhot%200.1%20setup.exe).
+- Download and run the [SMolPhot installer](https://github.com/ardiloot/SMolPhot/releases/download/v0.1/SMolPhot.0.1.setup.exe).
 
 ## Get the example files
 
-- Download and unpack the [example files]().  
+- Download and unpack the [example files](https://github.com/ardiloot/SMolPhot/releases/download/v0.1/example.zip).  
 - These contain example datasets and configurations.
 
 ## Run
