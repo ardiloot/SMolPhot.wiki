@@ -58,50 +58,50 @@ The following instructions guide you throught the installation of SMolPhot softw
 
 ## Load dataset
 
-![Open](images\open.png)
+![Open](images/open.png)
 
 - Click the "Open" icon or select "File > Open" to load a dataset. Locate a dataset from the example directory. For example you can use "\example\datasets\MT0.N2.LD\3D-AS\3D-AS.yml".
 
 ## Load configuration
 
-![Load config](images\load_config.png)
+![Load config](images/load_config.png)
 
 - Click the "Load configuration" icon or select "Config > Load" config to load a corresponding configuration file. For example you can use "\example\configs\MT0.N2.LD-3D-AS.yaml".
 
 ## Axial calibration
 
-![Calibration tab](images\calibration_tab.png)
+![Calibration tab](images/calibration_tab.png)
 
 - Select the "Axial calibration" tab.
 
-![Calibrate](images\calibrate.png)
+![Calibrate](images/calibrate.png)
 
 - Click on the "Calibrate" button to do the axial calibration.
 
 ## View frames
 
-![Frames tab](images\frames_tab.png)
+![Frames tab](images/frames_tab.png)
 
 - You can view individual frames by selecting the "Frames" tab. Use left and right arrow keys to cycle through frames.
 
-![Frames](images\frames.png)
+![Frames](images/frames.png)
 
 ## Calculate molecule positions
 
-![Hi-res image tab](images\hi-res_image_tab.png)
+![Hi-res image tab](images/hi-res_image_tab.png)
 
 - Select the "Hi-res image" tab.
 
-![Process frames](images\process_frames.png)
+![Process frames](images/process_frames.png)
 
 - Click on the "Process frames" button to calculate molecule positions and view the result.
 
-![Hi-res image](images\hi-res_image.png)
+![Hi-res image](images/hi-res_image.png)
 
 
 ## Save result
 
-![Save](images\save.png)
+![Save](images/save.png)
 
 - Click on the "Save" button in the "Hi-res image" tab to save the results to a csv file.
 
