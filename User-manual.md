@@ -1,8 +1,43 @@
-[[Home]]
 
 # Table of Contents
 
-[TOC]
+- [Getting started](#getting-started)
+  * [Download and install](#download-and-install)
+  * [Get the example files](#get-the-example-files)
+  * [Run](#run)
+  * [Load dataset](#load-dataset)
+  * [Load configuration](#load-configuration)
+  * [Axial calibration](#axial-calibration)
+  * [View frames](#view-frames)
+  * [Calculate molecule positions](#calculate-molecule-positions)
+  * [Save result](#save-result)
+- [Description of Graphical User Interface](#description-of-graphical-user-interface)
+  * [Info tab](#info-tab)
+  * [Axial calibration](#axial-calibration-1)
+  * [Frames](#frames)
+  * [Hi-Res image](#hi-res-image)
+- [Description of parameters](#description-of-parameters)
+  * [Pre-processors](#pre-processors)
+    + [Background subtractor](#background-subtractor)
+    + [Gaussian filter](#gaussian-filter)
+  * [PSFs](#psfs)
+    + [Gaussian](#gaussian)
+  * [Axial calibrator](#axial-calibrator)
+    + [Manual calibrator](#manual-calibrator)
+    + [Ground-truth calibrator](#ground-truth-calibrator)
+  * [Localizer](#localizer)
+    + [Local maxima localizer](#local-maxima-localizer)
+    + [Blob detection localizer](#blob-detection-localizer)
+    + [Region detection localizer](#region-detection-localizer)
+    + [Iterative localizer](#iterative-localizer)
+  * [Ground-Truth](#ground-truth)
+  * [Post-processors](#post-processors)
+    + [Nearest molecule post-processor](#nearest-molecule-post-processor)
+    + [Temporal correlation](#temporal-correlation)
+    + [Error removal post-processor](#error-removal-post-processor)
+    + [Bad molecule post-processor](#bad-molecule-post-processor)
+    + [Molecule sorter post-processor](#molecule-sorter-post-processor)
+    + [Shift](#shift)
 
 # Getting started
 
@@ -10,44 +45,44 @@ The following instructions guide you throught the installation of SMolPhot softw
 
 ## Download and install
 
-Download and run the [SMolPhot installer](https://bitbucket.org/ardiloot/smolphot-software/downloads/SMolPhot%200.1%20setup.exe).
+- Download and run the [SMolPhot installer](https://bitbucket.org/ardiloot/smolphot-software/downloads/SMolPhot%200.1%20setup.exe).
 
 ## Get the example files
 
-Download and unpack the [example files]().  
-These contain example datasets and configurations.
+- Download and unpack the [example files]().  
+- These contain example datasets and configurations.
 
 ## Run
 
-Run the SMolPhot software from Start menu.
+- Run the SMolPhot software from Start menu.
 
 ## Load dataset
 
-![Open](images\open.png)
+- ![Open](images\open.png)
 
-Click the "Open" icon or select "File > Open" to load a dataset. Locate a dataset from the example directory. For example you can use "\example\datasets\MT0.N2.LD\3D-AS\3D-AS.yml".
+- Click the "Open" icon or select "File > Open" to load a dataset. Locate a dataset from the example directory. For example you can use "\example\datasets\MT0.N2.LD\3D-AS\3D-AS.yml".
 
 ## Load configuration
 
-![Load config](images\load_config.png)
+- ![Load config](images\load_config.png)
 
-Click the "Load configuration" icon or select "Config > Load" config to load a corresponding configuration file. For example you can use "\example\configs\MT0.N2.LD-3D-AS.yaml".
+- Click the "Load configuration" icon or select "Config > Load" config to load a corresponding configuration file. For example you can use "\example\configs\MT0.N2.LD-3D-AS.yaml".
 
 ## Axial calibration
 
 ![Calibration tab](images\calibration_tab.png)
 
-Select the "Axial calibration" tab.
+- Select the "Axial calibration" tab.
 
 ![Calibrate](images\calibrate.png)
 
-Click on the "Calibrate" button to do the axial calibration.
+- Click on the "Calibrate" button to do the axial calibration.
 
 ## View frames
 
 ![Frames tab](images\frames_tab.png)
 
-You can view individual frames by selecting the "Frames" tab. Use left and right arrow keys to cycle through frames.
+- You can view individual frames by selecting the "Frames" tab. Use left and right arrow keys to cycle through frames.
 
 ![Frames](images\frames.png)
 
@@ -55,11 +90,11 @@ You can view individual frames by selecting the "Frames" tab. Use left and right
 
 ![Hi-res image tab](images\hi-res_image_tab.png)
 
-Select the "Hi-res image" tab.
+- Select the "Hi-res image" tab.
 
 ![Process frames](images\process_frames.png)
 
-Click on the "Process frames" button to calculate molecule positions and view the result.
+- Click on the "Process frames" button to calculate molecule positions and view the result.
 
 ![Hi-res image](images\hi-res_image.png)
 
@@ -68,9 +103,7 @@ Click on the "Process frames" button to calculate molecule positions and view th
 
 ![Save](images\save.png)
 
-Click on the "Save" button in the "Hi-res image" tab to save the results to a csv file.
-
-####################################################################################################################
+- Click on the "Save" button in the "Hi-res image" tab to save the results to a csv file.
 
 # Description of Graphical User Interface
 
@@ -124,7 +157,6 @@ The main windows in tab:
 
 * **Goodness panel:** Displays the validation characteristics. It shows dependencies between JAC and rmsXY, rmsZ.
 
-####################################################################################################################
 
 # Description of parameters
 
