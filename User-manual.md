@@ -58,13 +58,13 @@ The following instructions guide you throught the installation of SMolPhot softw
 
 ## Load dataset
 
-- ![Open](images\open.png)
+![Open](images\open.png)
 
 - Click the "Open" icon or select "File > Open" to load a dataset. Locate a dataset from the example directory. For example you can use "\example\datasets\MT0.N2.LD\3D-AS\3D-AS.yml".
 
 ## Load configuration
 
-- ![Load config](images\load_config.png)
+![Load config](images\load_config.png)
 
 - Click the "Load configuration" icon or select "Config > Load" config to load a corresponding configuration file. For example you can use "\example\configs\MT0.N2.LD-3D-AS.yaml".
 
